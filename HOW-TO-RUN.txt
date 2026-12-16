@@ -38,4 +38,4 @@ VOICE
   If the browser's speech service doesn't work, switch the small toggle under the text box to
   "on-device": it downloads a speech model once (about 80 MB) and then works offline.
 
-Prefer not to install anything? The same app is online at https://cadvoice-studio.netlify.app
+Prefer not to install anything? The same app is online at https://cadvoice.netlify.app/
