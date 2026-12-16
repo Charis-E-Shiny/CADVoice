@@ -6,9 +6,9 @@ CADVoice is a local-first, browser-based natural-language CAD/ECAD scene builder
 
 ## Screenshots
 
-![CADVoice with a furnished scene built from real 3D models](screenshots/cadvoice-main.png)
+![CADVoice room workspace showing a furnished living room](screenshots/room-workspace.png)
 
-![Arduino UNO R3 from a real STEP model, top view in ECAD mode](screenshots/arduino-uno-detail.png)
+![CADVoice circuit workspace with an Arduino Uno, breadboard, and running LED simulation](screenshots/circuit-workspace.png)
 
 ## What's new in this version
 
